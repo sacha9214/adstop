@@ -11946,6 +11946,7 @@ a[href^="https://www.facebook.com/dialog/share?"]{display:none!important}
 a[href^="https://www.facebook.com/share.php?"]{display:none!important}
 a[href^="https://www.facebook.com/sharer.php?"]{display:none!important}
 a[href^="https://www.facebook.com/sharer/sharer.php"]{display:none!important}
+a[href^="https://www.facebook.com/sharer?"]{display:none!important}
 a[href^="https://www.google.com/preferences/source?q="]{display:none!important}
 a[href^="https://www.linkedin.com/cws/share?"]{display:none!important}
 a[href^="https://www.linkedin.com/shareArticle?"]{display:none!important}
